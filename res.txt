@@ -1,0 +1,733 @@
+Trying example: test_list_shrinking(
+    lst=[],
+)
+Trying example: test_list_shrinking(
+    lst=[0],
+)
+Trying example: test_list_shrinking(
+    lst=[-111],
+)
+Trying example: test_list_shrinking(
+    lst=[-6_607_731_953_454_717_548],
+)
+Trying example: test_list_shrinking(
+    lst=[-6_607_731_953_454_717_548, 19680],
+)
+Trying example: test_list_shrinking(
+    lst=[29207],
+)
+Trying example: test_list_shrinking(
+    lst=[30076],
+)
+Trying example: test_list_shrinking(
+    lst=[6471],
+)
+Trying example: test_list_shrinking(
+    lst=[26893],
+)
+Trying example: test_list_shrinking(
+    lst=[-89],
+)
+Trying example: test_list_shrinking(
+    lst=[1_303_872_986],
+)
+Trying example: test_list_shrinking(
+    lst=[-41],
+)
+Trying example: test_list_shrinking(
+    lst=[-41, 11908],
+)
+Trying example: test_list_shrinking(
+    lst=[11908, 11908],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[-8_620_291_904_335_244_308],
+)
+Trying example: test_list_shrinking(
+    lst=[-201, 14811],
+)
+Trying example: test_list_shrinking(
+    lst=[14811, 14811],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[14811],
+)
+Trying example: test_list_shrinking(
+    lst=[100],
+)
+Trying example: test_list_shrinking(
+    lst=[18, -18116, 26, 95, 431916519, -53, -16895, 23734, 4207, 417779123],
+)
+Trying example: test_list_shrinking(
+    lst=[18, -18116, 26, 95, 431916519, -53, 18, 23734, 4207, 417779123],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[18, -18116, -53, 95, 431916519, -53, 18, 23734, 4207, 417779123],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[18,
+     -18116,
+     417779123,
+     95,
+     431916519,
+     -53,
+     18,
+     23734,
+     4207,
+     417779123],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[18,
+     -18116,
+     417779123,
+     431916519,
+     431916519,
+     -53,
+     18,
+     23734,
+     4207,
+     417779123],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[18,
+     431916519,
+     417779123,
+     431916519,
+     431916519,
+     -53,
+     18,
+     23734,
+     4207,
+     417779123],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[18,
+     431916519,
+     417779123,
+     431916519,
+     431916519,
+     -53,
+     18,
+     23734,
+     23734,
+     417779123],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[62],
+)
+Trying example: test_list_shrinking(
+    lst=[-11237, -50],
+)
+Trying example: test_list_shrinking(
+    lst=[-50, -50],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+Trying example: test_list_shrinking(
+    lst=[-50],
+)
+Trying example: test_list_shrinking(
+    lst=[-2_104_941_459, 1080, 7846],
+)
+Trying example: test_list_shrinking(
+    lst=[-50, -50],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+
+================================================================================
+HYPOTHESIS SHRINKING PROCESS STARTED
+================================================================================
+Initial shrink target: (True, -50, True, -50, False)
+Initial size: 5 choices
+Initial nodes: 5 nodes
+Available shrink passes: ['try_trivial_spans', 'node_program_XXXXX', 'node_program_XXXX', 'node_program_XXX', 'node_program_XX', 'node_program_X', 'pass_to_descendant', 'reorder_spans', 'minimize_duplicated_choices', 'minimize_individual_choices', 'redistribute_numeric_pairs', 'lower_integers_together', 'lower_duplicated_characters']
+================================================================================
+
+
+--------------------------------------------------------------------------------
+Starting initial coarse reduction
+Current target: (True, -50, True, -50, False) (size: 5)
+--------------------------------------------------------------------------------
+
+Initial coarse reduction completed
+  Size reduced from 5 to 5 choices
+  Deleted: 0 choices
+  Current target: (True, -50, True, -50, False)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+Starting greedy shrink loop to find fixed point
+Current target: (True, -50, True, -50, False) (size: 5)
+--------------------------------------------------------------------------------
+
+[LOOP ITERATION 1]
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 6 (start: 4, end: 5)
+      Span choice_count: 1
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 5 (start: 3, end: 4)
+      Span choice_count: 1
+Trying example: test_list_shrinking(
+    lst=[-50, 0],
+)
+  Pass completed: 1 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 4 (start: 2, end: 4)
+      Span choice_count: 2
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 3 (start: 1, end: 2)
+      Span choice_count: 1
+Trying example: test_list_shrinking(
+    lst=[0, -50],
+)
+  Pass completed: 1 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 2 (start: 0, end: 2)
+      Span choice_count: 2
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 1 (start: 0, end: 5)
+      Span choice_count: 5
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [try_trivial_spans] Trying span at index 0 (start: 0, end: 5)
+      Span choice_count: 5
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXXXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'minimize_duplicated_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [minimize_duplicated_choices] Found 1 duplicated nodes
+      Type: boolean, Value: False
+      Indices: [4]
+      ✗ Not enough non-trivial nodes to minimize
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'minimize_duplicated_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, -50, True, -50, False)
+    [minimize_duplicated_choices] Found 2 duplicated nodes
+      Type: integer, Value: -50
+      Indices: [1, 3]
+Trying example: test_list_shrinking(
+    lst=[50, 50],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+
+[SHRINK #1] Target updated!
+  Old choices: (True, -50, True, -50, False) (size: 5)
+  New choices: (True, 50, True, 50, False) (size: 5)
+  Deleted: 0 choices
+  Test calls so far: 44
+Trying example: test_list_shrinking(
+    lst=[0, 0],
+)
+Traceback (most recent call last):
+  File "/Users/luyukai/Hypothesis_single_test/example_1.py", line 22, in test_list_shrinking
+    assert not has_duplicate_elements(lst), f"has duplicate element"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: has duplicate element
+
+
+[SHRINK #2] Target updated!
+  Old choices: (True, 50, True, 50, False) (size: 5)
+  New choices: (True, 0, True, 0, False) (size: 5)
+  Deleted: 0 choices
+  Test calls so far: 45
+  Pass completed: 2 calls, 2 shrinks, 0 deletions
+  New target: (True, 0, True, 0, False) (size: 5)
+
+[SHRINK PASS] Running 'minimize_duplicated_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [minimize_duplicated_choices] Found 2 duplicated nodes
+      Type: integer, Value: 0
+      Indices: [1, 3]
+      ✗ Not enough non-trivial nodes to minimize
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'minimize_duplicated_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [minimize_duplicated_choices] Found 2 duplicated nodes
+      Type: boolean, Value: True
+      Indices: [0, 2]
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'minimize_duplicated_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [minimize_duplicated_choices] Found 1 duplicated nodes
+      Type: boolean, Value: False
+      Indices: [4]
+      ✗ Not enough non-trivial nodes to minimize
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'minimize_individual_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [minimize_individual_choices] Trying to minimize node at index 2
+      Type: boolean, Value: True
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'minimize_individual_choices' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [minimize_individual_choices] Trying to minimize node at index 0
+      Type: boolean, Value: True
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'redistribute_numeric_pairs' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'lower_integers_together' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'lower_duplicated_characters' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[LOOP ITERATION 1 COMPLETED]
+  Current target: (True, 0, True, 0, False) (size: 5)
+  Total shrinks so far: 2
+  Total calls so far: 45
+
+[LOOP ITERATION 2]
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 0 (start: 0, end: 5)
+      Span choice_count: 5
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 6 (start: 4, end: 5)
+      Span choice_count: 1
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 5 (start: 3, end: 4)
+      Span choice_count: 1
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 4 (start: 2, end: 4)
+      Span choice_count: 2
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 3 (start: 1, end: 2)
+      Span choice_count: 1
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 2 (start: 0, end: 2)
+      Span choice_count: 2
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'try_trivial_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+    [try_trivial_spans] Trying span at index 1 (start: 0, end: 5)
+      Span choice_count: 5
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXXXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XXX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_XX' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'node_program_X' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'pass_to_descendant' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[SHRINK PASS] Running 'reorder_spans' (order: prefix)
+  Current target size: 5 choices
+  Current target: (True, 0, True, 0, False)
+  Pass completed: 0 calls, 0 shrinks, 0 deletions
+
+[LOOP ITERATION 2 COMPLETED]
+  Current target: (True, 0, True, 0, False) (size: 5)
+  Total shrinks so far: 2
+  Total calls so far: 45
+
+[LOOP ITERATION 3]
+
+[LOOP ITERATION 3 COMPLETED]
+  Current target: (True, 0, True, 0, False) (size: 5)
+  Total shrinks so far: 2
+  Total calls so far: 45
+
+================================================================================
+HYPOTHESIS SHRINKING PROCESS COMPLETED
+================================================================================
+Final shrink target: (True, 0, True, 0, False)
+Final size: 5 choices
+Final nodes: 5 nodes
+Total choices deleted: 0
+Total shrinks performed: 2
+Total test calls: 4
+================================================================================
+
